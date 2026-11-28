@@ -200,7 +200,8 @@ body {
 .events-grid { display: grid; gap: 20px; }
 
 /* Itinerary */
-.itd-row { display: flex; align-items: center; }
+.itd-row { display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+.itd-row > span:first-child { flex: 0 0 auto; white-space: nowrap; }
 
 /* Gallery */
 .glass-gallery {
