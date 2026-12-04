@@ -1,0 +1,34 @@
+KREDIT GAMBAR: Lapan Tangkai (contoh laman web, perniagaan rekaan)
+Semua gambar dari Wikimedia Commons, saiz dikecilkan ke lebar 640px (JPEG q72). Tiada perubahan lain.
+Gambar hiasan sahaja: bukan gambar mana-mana perniagaan sebenar.
+Gambar yang dimuat turun tetapi tidak digunakan pada laman: hero.jpg (Beach Wedding Bouquet, orang kelihatan), lisianthus.jpg (latar belakang ada orang).
+
+ikat.jpg  (gambar hero pada laman)
+  Fail   : Bouquet of white, pink and yellow flowers.jpg
+  Sumber : https://commons.wikimedia.org/wiki/File:Bouquet_of_white,_pink_and_yellow_flowers.jpg
+  Oleh   : Miya
+  Lesen  : CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+
+mawar.jpg
+  Fail   : Bouquet of roses of various colours.jpg
+  Sumber : https://commons.wikimedia.org/wiki/File:Bouquet_of_roses_of_various_colours.jpg
+  Oleh   : Rohini
+  Lesen  : CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+
+orkid.jpg
+  Fail   : Phalaenopsis Orchid and Hydrangea.jpg
+  Sumber : https://commons.wikimedia.org/wiki/File:Phalaenopsis_Orchid_and_Hydrangea.jpg
+  Oleh   : Vimukthi
+  Lesen  : CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+
+meja.jpg
+  Fail   : Flower arrangement.jpg
+  Sumber : https://commons.wikimedia.org/wiki/File:Flower_arrangement.jpg
+  Oleh   : MarkBuckawicki
+  Lesen  : CC0 https://creativecommons.org/publicdomain/zero/1.0
+
+majlis.jpg
+  Fail   : Elegant dining setup for a special event showcasing detailed table decor and floral centerpieces.jpg
+  Sumber : https://commons.wikimedia.org/wiki/File:Elegant_dining_setup_for_a_special_event_showcasing_detailed_table_decor_and_floral_centerpieces.jpg
+  Oleh   : Shixart1985
+  Lesen  : CC BY 2.0 https://creativecommons.org/licenses/by/2.0

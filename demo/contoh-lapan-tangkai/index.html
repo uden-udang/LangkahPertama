@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<!--
+  BUILD: contoh-landing-lapan-tangkai (Langkah Pertama · D32 social post v2).
+  Reka bentuk sendiri, bukan salinan Bertih Pandan.
+  PERNIAGAAN REKAAN: "Lapan Tangkai" ialah nama ciptaan. Semakan web 19 Nov 2026:
+  carian tepat "Lapan Tangkai" (bunga/florist/kedai/gubahan) tidak menemui perniagaan
+  dengan nama itu; padanan terdekat hanyalah deskripsi produk "lapan tangkai" bunga
+  pada kedai lain. Calon yang ditolak: "Tangkai Senja" (perkataan Senja dipakai
+  produk/jenama lain), "Jingga Florist" (kedai sebenar di Indonesia), "Kuntum Tampin"
+  (ada florist sebenar di Tampin; Lynz Tampin Surprise juga prospect sebenar).
+  Tiada ulasan, testimoni, penarafan, liputan media, anugerah, bilangan pelanggan atau harga.
+  Tiada telefon/mesej/emel/alamat/QR. Gambar: Wikimedia Commons, 640px, CREDITS.txt.
+-->
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#9c4221">
+<title>Lapan Tangkai · Contoh laman web (perniagaan rekaan) | Langkah Pertama</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --terra:#9c4221; --terra-2:#c45c32; --terra-deep:#6e2d16;
+  --blush:#f3d5c7; --petal:#e8907a; --cream:#faf6f1; --cream-2:#f3e6da;
+  --ink:#2a1c16; --muted:#6b5348; --line:#ead9cf; --white:#fff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;scroll-behavior:smooth}
+body{font:400 16px/1.6 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--cream);-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.12}
+:focus-visible{outline:3px solid var(--petal);outline-offset:3px}
+.skip{position:absolute;left:12px;top:-70px;background:var(--terra);color:#fff;padding:12px 16px;border-radius:10px;z-index:50;text-decoration:none;font-weight:800}
+.skip:focus{top:12px}
+.wrap{width:min(1080px,100% - 32px);margin-inline:auto}
+.stripe{height:10px;background:repeating-linear-gradient(90deg,var(--terra) 0 8px,var(--blush) 8px 16px,var(--cream-2) 16px 22px,var(--terra-2) 22px 28px)}
+.contoh-bar{background:var(--ink);color:#f4eadf;font:600 12.5px/1.45 Figtree,sans-serif;text-align:center;padding:9px 14px}
+.contoh-bar b{color:var(--blush)}
+.promo-bar{background:var(--terra);color:#fffaf4;font:800 13px/1.4 Figtree,sans-serif;text-align:center;letter-spacing:.02em;padding:10px 14px}
+.hero{padding:22px 0 28px}
+.brand{display:flex;align-items:center;gap:10px;font:800 12.5px/1 Figtree,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--terra)}
+.hero h1{font-size:clamp(36px,10.5vw,76px);letter-spacing:-.02em;margin:12px 0 10px;color:var(--ink)}
+.hero h1 em{font-style:normal;color:var(--terra);display:block}
+.lead{font-size:16px;color:var(--muted);max-width:30em}
+.tray{position:relative;margin:18px 0 0;border-radius:28px 28px 80px 28px;overflow:hidden;box-shadow:0 16px 0 -6px var(--blush),0 18px 40px -18px rgba(156,66,33,.4)}
+.tray img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.cap{position:absolute;left:12px;bottom:12px;background:rgba(42,28,22,.72);color:#fff;font-size:11px;line-height:1.3;padding:5px 9px;border-radius:8px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px;list-style:none}
+.facts li{background:var(--cream-2);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:999px;border:0;font:800 15px/1 Figtree,sans-serif;cursor:pointer;text-decoration:none}
+.btn-terra{background:var(--terra);color:#fff;box-shadow:0 5px 0 var(--terra-deep)}
+.btn-terra:active{transform:translateY(3px);box-shadow:0 2px 0 var(--terra-deep)}
+.btn-ghost{background:transparent;color:var(--terra);border:2px solid var(--terra)}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.demo-note{display:none;margin-top:16px;background:#fff;color:var(--ink);border:1.5px dashed var(--terra-2);padding:12px 14px;border-radius:14px;font-size:14px}
+.demo-note.show{display:block}
+section.block{padding:48px 0}
+.eyebrow{font:800 12px/1 Figtree,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--terra-2)}
+.sec-head{margin-bottom:20px;max-width:600px}
+.sec-head h2{font-size:clamp(30px,7.5vw,48px);margin:8px 0 8px}
+.sec-head p{color:var(--muted)}
+.gubah-list{list-style:none;display:grid;gap:16px}
+.gubah{background:#fff;border-radius:22px;overflow:hidden;border:1px solid var(--line);display:grid}
+.gubah .ph{position:relative}
+.gubah img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.gubah .ph span{position:absolute;right:8px;bottom:8px;background:rgba(42,28,22,.7);color:#fff;font-size:10px;line-height:1.2;padding:3px 6px;border-radius:6px;max-width:calc(100% - 16px)}
+.gubah .tx{padding:14px 16px 16px}
+.gubah h3{font-size:22px}
+.gubah p{font-size:14.5px;color:var(--muted);margin-top:4px}
+.tag{display:inline-block;margin-top:8px;font:700 11px/1 Figtree,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--terra);background:var(--cream-2);padding:5px 8px;border-radius:6px}
+.majlis{background:var(--terra);color:#f8efe8}
+.majlis .eyebrow{color:var(--blush)}
+.majlis .sec-head p{color:#f3d5c7}
+.majlis-ph{border-radius:24px 80px 24px 24px;overflow:hidden;position:relative;margin-bottom:20px}
+.majlis-ph img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.sesuai{list-style:none;display:grid;gap:10px}
+.sesuai li{display:flex;gap:12px;align-items:flex-start;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:14px 16px}
+.sesuai b{display:block;font:600 19px/1.2 Fraunces,serif;color:#fff}
+.sesuai span.i{font-size:22px;line-height:1}
+.steps{list-style:none;display:grid;gap:14px;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding:18px 18px 18px 74px;background:#fff;border:1px solid var(--line);border-radius:20px}
+.steps li::before{content:counter(s);position:absolute;left:16px;top:16px;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font:600 22px/1 Fraunces,serif;color:#fff;background:var(--terra-2)}
+.steps h3{font-size:21px}
+.steps p{color:var(--muted);font-size:15px}
+.cta{text-align:center;padding:56px 0 64px;background:var(--cream-2)}
+.cta h2{font-size:clamp(32px,8.5vw,56px);margin:10px 0}
+.cta p{color:var(--muted);margin:0 auto 22px;max-width:30em}
+.cta .cta-row{justify-content:center}
+.cta .demo-note{max-width:520px;margin-inline:auto;text-align:left}
+.cta .btn-terra{min-height:56px;padding:0 32px;font-size:16px}
+.foot{background:var(--ink);color:#d7cbbf;padding:30px 0 40px;font-size:13px}
+.foot .preview{font-weight:800;color:#fff;font-size:14px}
+.foot .rekaan{margin:8px 0;color:var(--blush);font-weight:600}
+.foot ul{margin-top:12px;font-size:12px;list-style:none}
+.foot li{padding:2px 0}
+@media (min-width:820px){
+  .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+  .tray{margin:0}
+  .gubah-list{grid-template-columns:1fr 1fr;gap:18px}
+  .gubah:first-child{grid-column:1/-1;grid-template-columns:1.1fr 1fr;align-items:center}
+  .majlis-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+  .steps{grid-template-columns:repeat(3,1fr)}
+  section.block{padding:72px 0}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#utama">Langkau ke kandungan</a>
+<div class="contoh-bar" role="note"><b>Contoh laman web</b> · perniagaan rekaan untuk tunjuk cara</div>
+<div class="promo-bar">Promo musim majlis · tempahan awal sudah dibuka</div>
+<div class="stripe" aria-hidden="true"></div>
+
+<main id="utama" tabindex="-1">
+  <section class="hero" aria-labelledby="hero-tajuk">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="brand"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="16" r="6" fill="#e8907a"/><circle cx="9" cy="12" r="5" fill="#c45c32"/><circle cx="19" cy="12" r="5" fill="#9c4221"/><path d="M14 16v9" stroke="#6e2d16" stroke-width="1.6" stroke-linecap="round"/></svg>Lapan Tangkai · gubahan bunga</p>
+        <h1 id="hero-tajuk">Bunga ikat, <em>untuk majlis kecil.</em></h1>
+        <p class="lead">Gubahan untuk majlis rumah, hadiah, dan meja majlis. Semua info dalam satu page, satu butang jelas untuk tanya tempahan.</p>
+        <ul class="facts" aria-label="Ringkasan">
+          <li>Tempahan awal</li>
+          <li>Ambil sendiri</li>
+          <li>Majlis kecil</li>
+        </ul>
+        <div class="cta-row">
+          <button class="btn btn-terra" type="button" data-demo-cta>Tanya tempahan</button>
+          <a class="btn btn-ghost" href="#gubahan">Lihat gubahan</a>
+        </div>
+        <p class="demo-note" role="status" aria-live="polite"></p>
+      </div>
+      <figure class="tray">
+        <img src="images/ikat.jpg" width="640" height="640" alt="Ikat bunga pink, kuning dan putih (gambar hiasan)" fetchpriority="high">
+        <figcaption class="cap">GAMBAR CONTOH · Miya · CC BY-SA 4.0</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="stripe" aria-hidden="true"></div>
+
+  <section class="block" id="gubahan" aria-labelledby="gubah-tajuk">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Gubahan kami</p>
+        <h2 id="gubah-tajuk">Pilih ikut cara pakai</h2>
+        <p>Jenis bunga berubah ikut musim. Ini contoh susunan, bukan stok tetap.</p>
+      </div>
+      <ul class="gubah-list">
+        <li class="gubah">
+          <div class="ph"><img src="images/mawar.jpg" width="640" height="579" loading="lazy" alt="Ikat mawar merah, kuning dan putih dalam pembungkus (gambar hiasan)"><span>GAMBAR CONTOH · Rohini · CC BY-SA 4.0</span></div>
+          <div class="tx"><h3>Ikat tangan</h3><p>Bunga diikat kemas, sesuai dibawa sebagai hadiah atau dibawa ke majlis.</p><span class="tag">Hadiah</span></div>
+        </li>
+        <li class="gubah">
+          <div class="ph"><img src="images/orkid.jpg" width="640" height="853" loading="lazy" alt="Gubahan orkid putih dan hydrangea biru dalam pasu kaca (gambar hiasan)"><span>GAMBAR CONTOH · Vimukthi · CC BY-SA 3.0</span></div>
+          <div class="tx"><h3>Gubahan pasu</h3><p>Disusun dalam pasu, sedia diletak di meja atau sudut rumah.</p><span class="tag">Pasu</span></div>
+        </li>
+        <li class="gubah">
+          <div class="ph"><img src="images/meja.jpg" width="640" height="853" loading="lazy" alt="Gubahan bunga matahari dan cengkih dalam pasu kaca di atas meja (gambar hiasan)"><span>GAMBAR CONTOH · MarkBuckawicki · CC0</span></div>
+          <div class="tx"><h3>Gubahan meja</h3><p>Saiz sederhana untuk meja majlis atau jamuan di rumah.</p><span class="tag">Meja</span></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block majlis" id="majlis" aria-labelledby="majlis-tajuk">
+    <div class="wrap majlis-grid">
+      <figure class="majlis-ph">
+        <img src="images/majlis.jpg" width="640" height="958" loading="lazy" alt="Meja majlis dengan gubahan bunga kecil di tengah (gambar hiasan)">
+        <figcaption class="cap">GAMBAR CONTOH · Shixart1985 · CC BY 2.0</figcaption>
+      </figure>
+      <div>
+        <div class="sec-head">
+          <p class="eyebrow">Untuk majlis</p>
+          <h2 id="majlis-tajuk">Satu meja, nampak kemas</h2>
+          <p>Gubahan disusun mengikut saiz majlis. Jenis dan jumlah dibincang semasa tempahan.</p>
+        </div>
+        <ul class="sesuai">
+          <li><span class="i" aria-hidden="true">🏠</span><div><b>Majlis di rumah</b>Gubahan meja yang tidak memenuhi ruang.</div></li>
+          <li><span class="i" aria-hidden="true">🎁</span><div><b>Hadiah</b>Ikat tangan, sedia diberi.</div></li>
+          <li><span class="i" aria-hidden="true">🌿</span><div><b>Hias sudut</b>Pasu untuk ruang tamu atau pintu masuk.</div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="cara-tajuk">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Cara tempah</p>
+        <h2 id="cara-tajuk">Tiga langkah mudah</h2>
+      </div>
+      <ol class="steps">
+        <li><h3>Hantar mesej</h3><p>Beritahu tarikh, jenis gubahan dan tempat majlis.</p></li>
+        <li><h3>Sahkan tempahan</h3><p>Kami sahkan tarikh siap dan butiran tempahan.</p></li>
+        <li><h3>Ambil gubahan</h3><p>Ambil sendiri pada masa yang dipersetujui.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="cta" aria-labelledby="cta-tajuk">
+    <div class="wrap">
+      <p class="eyebrow">Tempahan</p>
+      <h2 id="cta-tajuk">Nak bunga untuk majlis korang?</h2>
+      <p>Tempah awal supaya gubahan siap tepat pada masanya.</p>
+      <div class="cta-row"><button class="btn btn-terra" type="button" id="cta-butang" data-demo-cta>Tanya tempahan</button></div>
+      <p class="demo-note" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+</main>
+
+<div class="stripe" aria-hidden="true"></div>
+<footer class="foot">
+  <p><strong>Contoh reka bentuk oleh Langkah Pertama</strong></p>
+  <div class="wrap">
+    <p class="preview">Design preview · Langkah Pertama</p>
+    <p class="rekaan">Contoh laman web · perniagaan rekaan untuk tunjuk cara</p>
+    <p>"Lapan Tangkai" ialah nama rekaan. Laman ini contoh reka bentuk oleh Langkah Pertama Digital Studio, bukan laman web rasmi mana-mana perniagaan. Butang tempahan hanya memaparkan nota demo; tiada apa-apa dihantar.</p>
+    <ul aria-label="Kredit gambar">
+      <li>Gambar hiasan dari Wikimedia Commons (senarai penuh: CREDITS.txt):</li>
+      <li>Ikat bunga pink dan kuning: Miya, CC BY-SA 4.0</li>
+      <li>Ikat mawar pelbagai warna: Rohini, CC BY-SA 4.0</li>
+      <li>Orkid dan hydrangea: Vimukthi, CC BY-SA 3.0</li>
+      <li>Gubahan meja: MarkBuckawicki, CC0</li>
+      <li>Meja majlis: Shixart1985, CC BY 2.0</li>
+    </ul>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var MSG='Pratonton sahaja: ini contoh laman untuk perniagaan rekaan. Pada laman sebenar, butang ini membuka saluran tempahan pemilik. Tiada apa-apa dihantar.';
+  document.querySelectorAll('[data-demo-cta]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var n=b.closest('.cta-row').parentNode.querySelector('.demo-note');
+      if(n){n.textContent=MSG;n.classList.add('show');}
+    });
+  });
+})();
+</script>
+</body>
+</html>
