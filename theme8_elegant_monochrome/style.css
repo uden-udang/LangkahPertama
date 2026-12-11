@@ -285,3 +285,9 @@ a.map-link.w-full { display: block; }
 
 /* Nama tetamu panjang (?to=, maks. 60 aksara) tidak melimpah */
 #guest-name { overflow-wrap: anywhere; }
+
+/* Phones: keep breathing room around the couple names in the hero */
+@media (max-width: 767px) {
+    .hero-text { padding: 0 24px; box-sizing: border-box; max-width: 100%; }
+    .hero-title { font-size: clamp(32px, 10.4vw, 48px); letter-spacing: clamp(3px, 1.3vw, 8px); }
+}
