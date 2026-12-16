@@ -57,6 +57,7 @@ h1{
   font-size:clamp(2.35rem, 11vw, 3.4rem);
   line-height:1.02;letter-spacing:-.02em;
 }
+.nw{white-space:nowrap}
 .lead{margin-top:12px;color:var(--muted);font-size:1.02rem;max-width:28ch}
 .chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin-top:16px}
 .chips li{
