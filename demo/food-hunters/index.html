@@ -24,6 +24,10 @@
       <a href="#galeri">Galeri</a>
       <a href="#kedai">Kedai</a>
     </nav>
+    <button class="bar-cart" id="barCart" type="button" aria-haspopup="dialog" aria-controls="cartDlg" aria-label="Senarai pesanan, kosong">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M3 4h2.2l2.3 10.4a1.6 1.6 0 0 0 1.6 1.3h7.9a1.6 1.6 0 0 0 1.6-1.2L20.5 8H6.2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.5" cy="19.5" r="1.5" fill="currentColor"/><circle cx="17" cy="19.5" r="1.5" fill="currentColor"/></svg>
+      <span class="bar-cart-n" id="barCartN" aria-hidden="true" hidden>0</span>
+    </button>
   </header>
 
   <main id="atas">
@@ -63,6 +67,7 @@
           <h3>Garlic Bread</h3>
           <p>Creamy dan fluffy: roti bertabur herba, krim lembut sampai ke dalam.</p>
           <ul class="tags"><li>Roti</li><li>Berkrim</li></ul>
+          <div class="dish-act"><button class="add-btn" type="button" data-add="garlic-bread" data-name="Garlic Bread" data-img="img/garlic-bread-creamy.webp" aria-label="Tambah Garlic Bread ke senarai pesanan"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><span>Tambah</span><span class="add-n" data-n="garlic-bread" aria-hidden="true" hidden></span></button></div>
         </div>
       </article>
 
@@ -73,6 +78,7 @@
           <h3>Tiramisu</h3>
           <p>Tiramisu dengan lapisan rangup di atas, siap dalam bekas untuk dibawa pulang.</p>
           <ul class="tags"><li>Dessert</li><li>Rangup</li></ul>
+          <div class="dish-act"><button class="add-btn" type="button" data-add="tiramisu" data-name="Tiramisu" data-img="img/tiramisu-cawan.webp" aria-label="Tambah Tiramisu ke senarai pesanan"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><span>Tambah</span><span class="add-n" data-n="tiramisu" aria-hidden="true" hidden></span></button></div>
         </div>
       </article>
 
@@ -83,6 +89,7 @@
           <h3>Dessert Krim Bijirin Warna-warni</h3>
           <p>Krim putih yang gebu, ditabur bijirin berwarna-warni sampai ke tepi bekas.</p>
           <ul class="tags"><li>Dessert</li><li>Berwarna</li></ul>
+          <div class="dish-act"><button class="add-btn" type="button" data-add="bijirin" data-name="Dessert Krim Bijirin Warna-warni" data-img="img/dessert-cereal.webp" aria-label="Tambah Dessert Krim Bijirin Warna-warni ke senarai pesanan"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><span>Tambah</span><span class="add-n" data-n="bijirin" aria-hidden="true" hidden></span></button></div>
         </div>
       </article>
 
@@ -93,15 +100,16 @@
           <h3>Dessert Krim Keju Parut</h3>
           <p>Lapisan krim yang sama, kali ini ditutup keju parut yang banyak.</p>
           <ul class="tags"><li>Dessert</li><li>Keju</li></ul>
+          <div class="dish-act"><button class="add-btn" type="button" data-add="keju" data-name="Dessert Krim Keju Parut" data-img="img/dessert-keju.webp" aria-label="Tambah Dessert Krim Keju Parut ke senarai pesanan"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><span>Tambah</span><span class="add-n" data-n="keju" aria-hidden="true" hidden></span></button></div>
         </div>
       </article>
 
       <div class="more reveal">
         <h3>Ada juga di kedai</h3>
         <ul class="more-list">
-          <li>Kek cheesetart</li>
-          <li>Thai bun</li>
-          <li>Tapai</li>
+          <li><button class="more-add" type="button" data-add="cheesetart" data-name="Kek cheesetart" aria-label="Tambah Kek cheesetart ke senarai pesanan"><span>Kek cheesetart</span><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><span class="add-n" data-n="cheesetart" aria-hidden="true" hidden></span></button></li>
+          <li><button class="more-add" type="button" data-add="thaibun" data-name="Thai bun" aria-label="Tambah Thai bun ke senarai pesanan"><span>Thai bun</span><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><span class="add-n" data-n="thaibun" aria-hidden="true" hidden></span></button></li>
+          <li><button class="more-add" type="button" data-add="tapai" data-name="Tapai" aria-label="Tambah Tapai ke senarai pesanan"><span>Tapai</span><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><span class="add-n" data-n="tapai" aria-hidden="true" hidden></span></button></li>
         </ul>
       </div>
     </section>
@@ -140,6 +148,38 @@
     <p class="foot-note">Gambar diambil dari page Facebook Food Hunters. Ini preview reka bentuk, bukan laman rasmi.</p>
     <p class="preview-line">Design preview · Langkah Pertama</p>
   </footer>
+
+  <div class="cbar-wrap" id="cbarWrap" hidden>
+    <button class="cbar" id="cbar" type="button" aria-haspopup="dialog" aria-controls="cartDlg">
+      <span class="cbar-n" id="cbarN" aria-hidden="true">0</span>
+      <span class="cbar-lbl"><b>Senarai pesanan</b><span id="cbarSub">0 item</span></span>
+      <span class="cbar-cta">Lihat</span>
+    </button>
+  </div>
+
+  <dialog class="cart" id="cartDlg" aria-labelledby="cartTitle">
+    <div class="cart-head">
+      <div>
+        <p class="kicker">Pratonton troli</p>
+        <h2 id="cartTitle">Senarai pesanan</h2>
+      </div>
+      <button class="cart-x" id="cartClose" type="button" aria-label="Tutup senarai pesanan"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
+    </div>
+    <div class="cart-body">
+      <ul class="cart-list" id="cartList"></ul>
+      <div class="cart-empty" id="cartEmpty">
+        <p><b>Senarai pesanan masih kosong.</b></p>
+        <p>Tekan “Tambah” pada menu untuk mula.</p>
+        <button class="btn btn-maroon" id="cartToMenu" type="button">Lihat menu</button>
+      </div>
+    </div>
+    <div class="cart-foot" id="cartFoot">
+      <p class="cart-total"><span>Jumlah item</span><b id="cartTotal">0</b></p>
+      <p class="cart-note">Ini pratonton sahaja. Pesanan tidak dihantar ke kedai.</p>
+      <button class="cart-clear" id="cartClear" type="button">Kosongkan senarai</button>
+    </div>
+  </dialog>
+  <p class="sr-only" id="cartLive" aria-live="polite"></p>
 
   <script src="script.js" defer></script>
 </body>
